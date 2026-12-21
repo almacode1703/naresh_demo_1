@@ -1,0 +1,5 @@
+/venv
+/.env
+/update
+/commit
+/chrome_db
